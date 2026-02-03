@@ -1,0 +1,14 @@
+# Render Blueprint - Backend Only
+services:
+  - type: web
+    name: mern-sample-backend
+    runtime: node
+    region: oregon
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
